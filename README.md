@@ -33,6 +33,16 @@
 
 ---
 
+## Live Motion Preview
+
+<p align="center">
+  <a href="https://annoris.github.io/marcus-vance-studio/">
+    <img src="assets/marcus-vance-demo.gif" alt="Marcus Vance Studio — Interactive Twin-Wheel Portfolio Live Demo" width="100%" />
+  </a>
+</p>
+
+---
+
 ## About Marcus Vance Studio (`MV`)
 
 **Marcus Vance Studio (`MV`)** is an interactive, kinetic portfolio and design-engineering showcase built for a London-based creative developer and studio founder. Instead of a traditional scrolling webpage, the entire experience lives inside a **locked `100vw × 100vh` viewport stage** driven by a counter-rotating twin-wheel navigation engine, real-time telemetry HUD, live multiplayer presence cursors, and a keyboard-first `⌘K` Command Palette.
