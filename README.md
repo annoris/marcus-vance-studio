@@ -103,22 +103,7 @@ Explore the full interactive experience right now via the official **[Live Demo]
 
 To obtain a **commercial license** and receive the **full clean, unminified source package** (including all 12 projects, custom geometric SVG emblems, twin-wheel physics engine, Dark/Light design tokens, and `DESIGN_SPEC.md`):
 
-1. **Send a contribution via Solana (`SOL`)** to the official wallet below.
-2. **Send your Solana transaction hash + GitHub username** via GitHub Issues or direct contact to verify your contribution and unlock full commercial source access.
-
-<div align="center">
-
-| Network | Wallet Address |
-| :--- | :--- |
-| **Solana (`SOL`)** | `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm` |
-
-<br />
-
-<img src="./assets/images/solana-qr.png" width="220" alt="Receive SOL QR Code" />
-
-</div>
-
-> **Warning:** Only send **SOL** on the **Solana network** to this wallet address. Sending tokens on any other network may result in permanent loss of funds.
+Open a **GitHub Issue** or reach out via direct contact with your GitHub username to request a commercial license and full clean source access.
 
 ---
 

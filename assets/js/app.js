@@ -2,7 +2,7 @@
  * ==========================================================================
  * Copyright (c) 2026 Annoris / Marcus Vance Studio. All Rights Reserved.
  * PROPRIETARY SOFTWARE — Unauthorized copying, cloning, or commercial use
- * without a verified Solana (SOL) license is strictly prohibited.
+ * without a commercial license is strictly prohibited.
  * Official Demo: https://annoris.github.io/marcus-vance-studio/
  * ==========================================================================
  * Marcus Vance Studio — Twin-Wheel 100vh Stage Engine
@@ -19,7 +19,7 @@
       'background:#141619;color:#4f9cf9;font-weight:700;padding:6px 10px;border:1px solid #4f9cf9;border-radius:4px;'
     );
     console.log(
-      '%cProprietary source code. Copying or commercial use without a verified Solana (SOL) license is prohibited. See README.md for full clean source access.',
+      '%cProprietary source code. Copying or commercial use without a commercial license is prohibited. See README.md for full clean source access.',
       'color:#98a1ae;font-size:12px;'
     );
   }
