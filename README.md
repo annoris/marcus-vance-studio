@@ -5,10 +5,10 @@
 **Interactive Creative Developer Portfolio — Locked 100vh Counter-Rotating Twin-Wheel Stage, Live Telemetry HUD & `⌘K` Command Palette**
 
 <p>
-  <a href="https://annoris.github.io/marcus-vance-studio/">
+  <a href="https://annorisfdez.github.io/marcus-vance-studio/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-Launch_Studio-4F9CF9?style=for-the-badge&logo=githubpages&logoColor=141619" alt="Live Demo" />
   </a>
-  <a href="https://github.com/annoris/marcus-vance-studio/stargazers">
+  <a href="https://github.com/annorisfdez/marcus-vance-studio/stargazers">
     <img src="https://img.shields.io/badge/STAR_THIS_REPO-Bookmark_Showcase-1C1F24?style=for-the-badge&logo=github&logoColor=F3F5F8" alt="Star on GitHub" />
   </a>
 </p>
@@ -23,11 +23,11 @@
 
 <br />
 
-<a href="https://annoris.github.io/marcus-vance-studio/">
+<a href="https://annorisfdez.github.io/marcus-vance-studio/">
   <img src="./assets/images/project-01.jpg" alt="Marcus Vance Studio — Interactive Twin-Wheel Portfolio Preview" width="100%" />
 </a>
 
-**[Launch Live Demo](https://annoris.github.io/marcus-vance-studio/)** · **[Twin-Wheel Architecture](#-core-architecture--features)** · **[Design System](#-obsidian-slate--glacial-cobalt-design-system)** · **[Commercial License & Source Access](#-commercial-license--full-clean-source-access)**
+**[Launch Live Demo](https://annorisfdez.github.io/marcus-vance-studio/)** · **[Twin-Wheel Architecture](#-core-architecture--features)** · **[Design System](#-obsidian-slate--glacial-cobalt-design-system)** · **[Commercial License & Source Access](#-commercial-license--full-clean-source-access)**
 
 </div>
 
@@ -36,7 +36,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/marcus-vance-studio/">
+  <a href="https://annorisfdez.github.io/marcus-vance-studio/">
     <img src="assets/marcus-vance-demo.gif" alt="Marcus Vance Studio — Interactive Twin-Wheel Portfolio Live Demo" width="100%" />
   </a>
 </p>
@@ -95,7 +95,7 @@ Engineered with **pure HTML5, CSS3, and Vanilla ES6 JavaScript**, it delivers 60
 
 ## Commercial License & Full Clean Source Access
 
-Explore the full interactive experience right now via the official **[Live Demo](https://annoris.github.io/marcus-vance-studio/)**.
+Explore the full interactive experience right now via the official **[Live Demo](https://annorisfdez.github.io/marcus-vance-studio/)**.
 
 > **Proprietary License Notice:** Copyright © 2026 Annoris / Marcus Vance Studio. **All Rights Reserved.** Copying, cloning, redistributing, or using this codebase for personal or commercial projects without a verified license is strictly prohibited. See [LICENSE](LICENSE) for full terms.
 
@@ -108,5 +108,5 @@ Open a **GitHub Issue** or reach out via direct contact with your GitHub usernam
 ---
 
 <div align="center">
-  <sub>© 2026 Annoris / Marcus Vance Studio — All Rights Reserved. Explore the <a href="https://annoris.github.io/marcus-vance-studio/">Live Demo</a>.</sub>
+  <sub>© 2026 Annoris / Marcus Vance Studio — All Rights Reserved. Explore the <a href="https://annorisfdez.github.io/marcus-vance-studio/">Live Demo</a>.</sub>
 </div>
